@@ -1,3 +1,4 @@
+require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
@@ -14,7 +15,7 @@ app.use(express.static(path.join(__dirname, '..', 'client')));
 app.use('/api/cards', cardRoutes);
 app.use('/api/enums', enumRoutes);
 
-mongoose.connect('mongodb://localhost:27017/spanishquiz')
+mongoose.connect(process.env.DB_CONNECT)
   .then(() => {
     console.log('Connected to MongoDB');
     app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
