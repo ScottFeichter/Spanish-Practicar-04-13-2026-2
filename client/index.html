@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spanish Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Spanish Quiz</h1>
+
+  <!-- Card Management -->
+  <section id="card-management">
+    <h2>Manage Cards</h2>
+    <div id="card-form">
+      <select id="card-type"><option value="">-- Type --</option></select>
+      <input id="card-term" placeholder="Term">
+
+      <label>English Definition</label>
+      <select id="card-pas-en"><option value="">-- Part of Speech --</option></select>
+      <div id="details-en" class="details-fields"></div>
+      <input id="card-def-en" placeholder="Definition (English)">
+
+      <label>Spanish Definition</label>
+      <select id="card-pas-es"><option value="">-- Part of Speech --</option></select>
+      <div id="details-es" class="details-fields"></div>
+      <input id="card-def-es" placeholder="Definition (Spanish)">
+
+      <label>Translations</label>
+      <input id="card-trans1" placeholder="Translation 1">
+      <input id="card-trans2" placeholder="Translation 2">
+      <input id="card-trans3" placeholder="Translation 3">
+
+      <label>False Definitions</label>
+      <input id="card-falseDef1" placeholder="False Definition 1">
+      <input id="card-falseDef2" placeholder="False Definition 2">
+      <input id="card-falseDef3" placeholder="False Definition 3">
+      <input id="card-falseDef4" placeholder="False Definition 4">
+
+      <label>False Translations</label>
+      <input id="card-falseTrans1" placeholder="False Translation 1">
+      <input id="card-falseTrans2" placeholder="False Translation 2">
+      <input id="card-falseTrans3" placeholder="False Translation 3">
+      <input id="card-falseTrans4" placeholder="False Translation 4">
+
+      <label>Examples</label>
+      <div id="examples-container"></div>
+      <button id="btn-add-example" type="button">+ Add Example</button>
+
+      <textarea id="card-notes" placeholder="Notes"></textarea>
+      <input id="card-tags" placeholder="Tags (comma separated)">
+
+      <button id="btn-add-card">Add Card</button>
+      <button id="btn-update-card" style="display:none;">Update Card</button>
+      <button id="btn-cancel-edit" style="display:none;">Cancel</button>
+    </div>
+
+    <div id="card-lookup">
+      <h3>Lookup Card</h3>
+      <input id="lookup-term" placeholder="Search by term...">
+      <button id="btn-lookup">Search</button>
+      <div id="lookup-results"></div>
+    </div>
+  </section>
+
+  <!-- Dictionary -->
+  <section id="dictionary-section">
+    <h2>Dictionary</h2>
+    <input id="dict-term" placeholder="Search for a term...">
+    <button id="btn-dict-search">Search</button>
+    <div id="dict-results"></div>
+  </section>
+
+  <!-- Conjugator -->
+  <section id="conjugator-section">
+    <h2>Conjugator</h2>
+    <input id="conj-term" placeholder="Search for a verb infinitive...">
+    <button id="btn-conj-search">Conjugate</button>
+    <div id="conj-results"></div>
+  </section>
+
+  <!-- Quiz -->
+  <section id="quiz-section">
+    <h2>Quiz</h2>
+
+    <div id="quiz-mode">
+      <label><input type="checkbox" class="mode-check" value="multipleChoice" checked> Multiple Choice</label>
+      <label><input type="checkbox" class="mode-check" value="trueFalse" checked> True / False</label>
+      <label><input type="checkbox" class="mode-check" value="writeIn" checked> Write-In</label>
+      <label><input type="checkbox" class="mode-check" value="sentenceBuilder" checked> Sentence Builder</label>
+    </div>
+
+    <div id="category-checkboxes"></div>
+
+    <button id="btn-new-quiz">New Quiz</button>
+
+    <div id="score-display">Score: 0 / 0 (0%)</div>
+
+    <div id="question-area">
+      <p id="question-text">Press "New Quiz" to start</p>
+      <div id="choices"></div>
+    </div>
+
+    <div id="quiz-nav">
+      <button id="btn-prev">Previous</button>
+      <button id="btn-next">Next</button>
+    </div>
+
+    <button id="btn-history">View History</button>
+    <div id="history" style="display:none;"></div>
+  </section>
+
+  <script src="components/state.js"></script>
+  <script src="components/quizLogic.js"></script>
+  <script src="components/enumLoader.js"></script>
+  <script src="components/cardForm.js"></script>
+  <script src="components/cardLookup.js"></script>
+  <script src="components/quizRenderer.js"></script>
+  <script src="components/quizControls.js"></script>
+  <script src="components/dictionary.js"></script>
+  <script src="components/conjugator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

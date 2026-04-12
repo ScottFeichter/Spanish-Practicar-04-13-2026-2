@@ -1,0 +1,76 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: sans-serif; max-width: 700px; margin: 2rem auto; padding: 0 1rem; }
+h1 { margin-bottom: 1rem; }
+h2 { margin: 1.5rem 0 0.5rem; }
+h3 { margin: 1rem 0 0.5rem; }
+
+input, select, button { padding: 0.4rem 0.6rem; margin: 0.2rem; font-size: 0.9rem; }
+input, select, textarea { width: 100%; }
+textarea { min-height: 60px; resize: vertical; }
+#card-form { display: flex; flex-direction: column; gap: 0.3rem; max-width: 400px; }
+.details-fields { display: flex; flex-direction: column; gap: 0.3rem; padding-left: 1rem; border-left: 3px solid #ccc; }
+
+#quiz-mode { margin: 0.5rem 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+#quiz-mode label { cursor: pointer; }
+
+#category-checkboxes { margin: 0.5rem 0; display: flex; gap: 1rem; flex-wrap: wrap; }
+#category-checkboxes label { cursor: pointer; }
+
+.write-in-field { margin-bottom: 0.4rem; }
+.write-in-result { padding: 0.5rem; border-radius: 4px; }
+.write-in-result.correct { background: #c3f0c3; border: 2px solid green; }
+.write-in-result.wrong { background: #f0c3c3; border: 2px solid red; }
+
+.sb-sentence { font-size: 1.2rem; }
+.sb-hint { color: #666; font-style: italic; font-size: 0.9rem; }
+
+#score-display { font-size: 1.2rem; font-weight: bold; margin: 0.5rem 0; }
+#question-text { font-size: 1.4rem; margin: 1rem 0; }
+
+#choices { display: flex; flex-direction: column; gap: 0.4rem; }
+.choice-btn { text-align: left; cursor: pointer; border: 2px solid #999; border-radius: 4px; background: #fff; }
+.choice-btn:hover:not(:disabled) { background: #eee; }
+.choice-btn.correct { background: #c3f0c3; border-color: green; }
+.choice-btn.wrong { background: #f0c3c3; border-color: red; }
+.choice-btn:disabled { cursor: default; }
+
+#quiz-nav { margin: 1rem 0; }
+
+.example-row { display: flex; gap: 0.3rem; align-items: center; }
+.example-row input { flex: 1; }
+.example-row button { flex-shrink: 0; width: auto; }
+
+.lookup-card { padding: 0.4rem; border-bottom: 1px solid #ccc; }
+.history-row { padding: 0.3rem; border-bottom: 1px solid #eee; }
+.history-row.correct { color: green; }
+.history-row.wrong { color: red; }
+
+/* Dictionary */
+#dictionary-section input { max-width: 400px; }
+.dict-entry { padding: 0.8rem; margin: 0.5rem 0; border: 1px solid #ddd; border-radius: 6px; }
+.dict-term { font-size: 1.4rem; font-weight: bold; }
+.dict-type { color: #666; font-style: italic; margin-bottom: 0.3rem; }
+.dict-pas { color: #888; font-size: 0.85rem; }
+.dict-def { margin: 0.2rem 0; }
+.dict-label { font-weight: bold; color: #555; }
+.dict-translations { margin: 0.3rem 0; }
+.dict-examples { margin: 0.3rem 0; }
+.dict-example { padding-left: 1rem; margin: 0.2rem 0; }
+.dict-tags { margin: 0.3rem 0; color: #777; font-size: 0.85rem; }
+.dict-notes { margin: 0.3rem 0; color: #555; font-size: 0.9rem; }
+
+/* Conjugator */
+#conjugator-section input { max-width: 400px; }
+.conj-verb { padding: 0.8rem; margin: 0.5rem 0; border: 1px solid #ddd; border-radius: 6px; }
+.conj-header { font-size: 1.4rem; font-weight: bold; }
+.conj-meta { color: #666; font-style: italic; font-size: 0.9rem; }
+.conj-meaning { color: #555; margin-bottom: 0.5rem; }
+.conj-empty { color: #999; font-style: italic; }
+.conj-mood { margin: 0.5rem 0; }
+.conj-mood-title { font-size: 1.1rem; font-weight: bold; text-transform: capitalize; border-bottom: 2px solid #333; margin-bottom: 0.3rem; }
+.conj-tense { margin: 0.3rem 0 0.6rem 1rem; }
+.conj-tense-title { font-weight: bold; color: #555; text-transform: capitalize; }
+.conj-row { display: flex; gap: 1rem; padding: 0.15rem 0; padding-left: 1rem; }
+.conj-person { min-width: 120px; color: #777; }
+.conj-form { font-weight: bold; min-width: 120px; }
+.conj-translation { color: #666; font-style: italic; }
