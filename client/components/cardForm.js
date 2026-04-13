@@ -119,14 +119,14 @@ function populateForm(card) {
 
 $('btn-add-card').addEventListener('click', async () => {
   const res = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(getFormData()) });
-  if (res.ok) { clearForm(); alert('Card added'); }
+  if (res.ok) { closeModal(); alert('Card added'); }
   else alert('Error: ' + (await res.json()).error);
 });
 
 $('btn-update-card').addEventListener('click', async () => {
   const res = await fetch(`${API}/${state.editingId}`, { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(getFormData()) });
-  if (res.ok) { clearForm(); alert('Card updated'); }
+  if (res.ok) { closeModal(); alert('Card updated'); }
   else alert('Error: ' + (await res.json()).error);
 });
 
-$('btn-cancel-edit').addEventListener('click', clearForm);
+$('btn-cancel-edit').addEventListener('click', closeModal);
